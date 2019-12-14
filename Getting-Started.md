@@ -11,11 +11,17 @@ New to React and need help? Visit the following links to become comfortable:
 2. [Mosh Hamedani's youtube video](https://www.youtube.com/watch?v=Ke90Tje7VS0&t=2921s)
 3. [Official Documentation](https://reactjs.org/docs/getting-started.html)
 
+# Backend
+
+Installation step is pretty big so please refer to the Installation step in README.md
+
+New to Django please follow: 
+
+1. https://tutorial.djangogirls.org/en/
+2. https://docs.djangoproject.com/en/2.2/intro/
+
+
 Need Help with Git and GitHub? You can find some pointers in the following links: 
 
 1. [Video](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
 2. [Blog](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
-
-# Backend
-
-Refer Installation in README.md file
